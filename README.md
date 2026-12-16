@@ -55,6 +55,8 @@ An end-to-end business-intelligence project built **entirely in Microsoft Excel*
 
 ## 3. Repository Structure
 
+---
+
 cinema-gear-sales-analytics-excel/
 ├── README.md
 ├── NOTES.md
@@ -317,4 +319,4 @@ The full log with business impact is in [**`NOTES.md`**](NOTES.md). Highlights:
 ## 👤 Author
 
 **[Asmaa Said]**
-[LinkedIn](www.linkedin.com/in/asmaa-said-si93) · [GitHub](https://github.com/Aasmaa-Said)
+[LinkedIn]((https://www.linkedin.com/in/asmaa-said-si93)) · [GitHub](https://github.com/Aasmaa-Said)
