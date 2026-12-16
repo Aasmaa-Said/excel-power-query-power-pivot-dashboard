@@ -25,7 +25,7 @@ let
     #"Appended Query" = Table.Combine({#"Changed Type3", unknownProduct}),
     #"Capitalized Each Word2" = Table.TransformColumns(#"Appended Query",{{"Category", Text.Proper, type text}}),
     #"Replaced Value10" = Table.ReplaceValue(#"Capitalized Each Word2","Monitors","Monitors & Accessories",Replacer.ReplaceText,{"Category"}),
-    #"Replaced Value11" = Table.ReplaceValue(#"Replaced Value10","Monitors & Accessories & Accessories","Monitors & Accessories",Replacer.ReplaceText,{"Category"}),
+    #"Replaced Value11" = Table.ReplaceValue(#"Replaced Value10","Monitors & Accessories & Accessories","Monitors & Accessories",Replacer.ReplaceText,{"Category"})
    
 in
     #"Replaced Value11"
