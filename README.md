@@ -55,7 +55,7 @@ An end-to-end business-intelligence project built **entirely in Microsoft Excel*
 
 ## 3. Repository Structure
 
----
+```
 
 cinema-gear-sales-analytics-excel/
 ├── README.md
@@ -72,7 +72,7 @@ cinema-gear-sales-analytics-excel/
     ├── Products.m
     └── Orders_01.m
 
----
+```
 
 ---
 ## 4. Source Data
@@ -306,7 +306,7 @@ The full log with business impact is in [**`NOTES.md`**](NOTES.md). Highlights:
 
 ## 13. How to Reproduce
 
-1. Download the three files from `data/raw/`.
+1. Download the three source files (`Customers.xlsx`, `Products.xlsx`, `Orders_01.xlsx`) from the repository root.
 2. Open the final workbook and go to **Data → Queries & Connections**.
 3. In each query, edit the `Source` step and point it to the **local path** of the corresponding file (the scripts reference the author's local folder).
 4. Click **Refresh All**.
@@ -319,4 +319,4 @@ The full log with business impact is in [**`NOTES.md`**](NOTES.md). Highlights:
 ## 👤 Author
 
 **[Asmaa Said]**
-[LinkedIn]((https://www.linkedin.com/in/asmaa-said-si93)) · [GitHub](https://github.com/Aasmaa-Said)
+[LinkedIn](https://www.linkedin.com/in/asmaa-said-si93) · [GitHub](https://github.com/Aasmaa-Said)
